@@ -26,6 +26,10 @@ Time spent in meetings before any model answered anything. From outside, an AI p
 
 An agent that gave the same headcount as the payroll report, every time. It handled more than 200 questions a week, and an answer took under a minute.
 
+One question shows the difference. A manager asked HR for the full history of an employee with more than 20 years at the company, every change of role and of salary, for an audit and a salary review before a promotion. That used to take weeks, and part of the answer was a guess. The agent told the whole story in minutes.
+
+It started with more than 20 people in HR. Forestry was the second area to ask for one. Nobody planned that rollout. One person showed another.
+
 ## What I take from it
 
 The hard part was never the agent. It was agreeing what headcount means. Every assistant I have built since starts with the definitions and their owners, and with a set of questions whose right answers are known before the model sees them. The [field-analytics-assistant](https://github.com/cicerao/field-analytics-assistant) repository is that idea in small scale.
